@@ -1,0 +1,23 @@
+= Wiki = 
+Diese Seite wird in ''echtem'' MediaWiki-Format geschrieben. Mal sehen ob das klappt.
+
+== Test Nummer 1 ==
+
+Wir machen eine lustige Liste
+* Ja
+** gerne
+** unbedingt
+* Nein
+** vielleicht
+** später
+** kann sein
+
+== Test 2 ==
+
+Auch das wird eine Liste
+
+# Aber dieses mal
+# legen wir fest
+# das alles darin
+** ob es will oder nicht
+# seine Ordnung hat
